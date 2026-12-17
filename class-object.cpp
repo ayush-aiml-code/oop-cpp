@@ -9,7 +9,9 @@ public:
     string subject;
     double salary;
 
-
+    void ChangeDept(string newDept){
+        dept = newDept;
+    }
 };
 
 int main(){
@@ -19,6 +21,14 @@ int main(){
     t1.subject = "Data Structures";
     t1.salary = 75000.0;
     cout << "Teacher 1 Details:" << endl;
+    cout << "Name: " << t1.name << endl;
+    cout << "Department: " << t1.dept << endl;
+    cout << "Subject: " << t1.subject << endl;
+    cout << "Salary: " << t1.salary << endl;
+
+    
+    t1.ChangeDept("Mathematics");
+    cout << "After changing department:" << endl;
     cout << "Name: " << t1.name << endl;
     cout << "Department: " << t1.dept << endl;
     cout << "Subject: " << t1.subject << endl;

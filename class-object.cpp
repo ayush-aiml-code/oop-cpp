@@ -3,14 +3,23 @@
 using namespace std;
 
 class Teacher{
+private:
+    double salary;
 public:
     string name;
     string dept;
     string subject;
-    double salary;
 
     void ChangeDept(string newDept){
         dept = newDept;
+    }
+
+    void setSalary(double newSalary){
+        salary = newSalary;
+    }
+
+    void getSalary(){
+        return salary;
     }
 };
 
@@ -26,7 +35,6 @@ int main(){
     cout << "Subject: " << t1.subject << endl;
     cout << "Salary: " << t1.salary << endl;
 
-    
     t1.ChangeDept("Mathematics");
     cout << "After changing department:" << endl;
     cout << "Name: " << t1.name << endl;
